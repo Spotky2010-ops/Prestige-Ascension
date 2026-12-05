@@ -1,2 +1,4 @@
 # Spotky2010-Advent-Calendar-Incremential
-Every 24 Prestige Reset Layer Endgame: 10^10^10000 Points. Set Font to Montserrat
+
+A 24-layer prestige incremental with 50 content features and an endgame at
+`10^10^10000` points. The interface uses the Montserrat font.
