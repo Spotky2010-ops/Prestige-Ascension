@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prestige Ascension</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Endgame Incremental</p>
+          <h1>Prestige Ascension</h1>
+        </div>
+        <div class="stat-pill">
+          <span>Reset layers</span>
+          <strong id="layerCount">0 / 24</strong>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Current points</p>
+          <h2 id="points">0</h2>
+          <p class="gain"><span id="gain">1</span> points / second</p>
+        </div>
+        <button id="prestigeButton" class="prestige-button" disabled>
+          <span id="prestigeButtonLabel">Prestige Locked</span>
+          <small id="prestigeRequirement">Requires 1,000 points</small>
+        </button>
+      </section>
+
+      <section class="grid">
+        <article class="panel upgrades-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Automation</p>
+              <h3>New Features</h3>
+            </div>
+            <span id="unlockedCount" class="count">0 / 50 unlocked</span>
+          </div>
+          <div id="featureGrid" class="feature-grid"></div>
+        </article>
+
+        <aside class="panel reset-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Progression</p>
+              <h3>24 Prestige Layers</h3>
+            </div>
+          </div>
+          <div id="layerGrid" class="layer-grid"></div>
+        </aside>
+      </section>
+
+      <footer>
+        <span>Endgame requirement</span>
+        <strong>10<sup>10<sup>10000</sup></sup> Points</strong>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
